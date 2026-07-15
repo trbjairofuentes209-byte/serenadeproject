@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maqueta HTML5</title>
+
+    <link rel="stylesheet" href="css/style.css">
+   
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <section class="banner-superior">
+         <div>
+            <img class="Logo" src="IMG/LogoSerenade-SinFondo.png" alt="Serenade">
+         </div>
+         <div>
+            <img class="Letras" src="IMG/LogoLetras.png" alt="Letra">
+         </div>
+
+         <div>
+          
+           <a href="https://music.youtube.com/" target="_blank" rel="noopener noreferrer">
+             <img class="YTM" src="IMG/Youtube-Music-Logo.png" alt="YTM">
+           </a>
+         </div>
+            </section>
+
+            <nav class="navbar">
+
+    <button class="menu-toggle" id="menu-toggle">
+        ☰
+    </button>
+
+    <ul class="nav-menu" id="nav-menu">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="Artistas.html">Artistas</a></li>
+        <li><a href="Albunes.html">Álbumes</a></li>
+        <li><a href="Playlist.html">Listas de reproducción</a></li>
+    </ul>
+
+</nav>
+
+        </header>
+
+        <main>
+
+            <section class="hero">
+                <div>
+            <img class="BannerP" src="IMG/BannerPrincipal2.png" alt="Principal">
+             <img class="img-slide" src="IMG/Banner2.gif" alt="Principal">
+         </div>
+            </section>
+
+            <section class="contenido">
+
+                <section class="articulos">
+
+                    <article><a href="https://music.youtube.com/playlist?list=OLAK5uy_lRWvJ7tL7palX7GoUvy0a2_aJJbLyO02I" target="_blank" rel="noopener noreferrer">
+                            <img src="IMG/Albun1.png" alt="Álbum 1" class="banner-articulo">
+                        </a></article>
+
+                    <article><a href="https://music.youtube.com/playlist?list=OLAK5uy_nYMlDvz2xsHq4iOnDZ2HiDgQ9A4KHOzgk" target="_blank" rel="noopener noreferrer">
+                            <img src="IMG/Albun2.png" alt="Álbum 2" class="banner-articulo">
+                        </a></article>
+
+                    <article>
+                        <a href="https://music.youtube.com/playlist?list=OLAK5uy_kJJnbUMC8qtcBqJuoVg_Mx9A7k3qq0eJE" target="_blank" rel="noopener noreferrer">
+                            <img src="IMG/Albun3.png" alt="Álbum 3" class="banner-articulo">
+                        </a>
+                    </article>
+
+                    <article>
+ <a href="https://music.youtube.com/playlist?list=OLAK5uy_nGw23B5OFa2gFhibzwllhHJwr7EkQcQ84" target="_blank" rel="noopener noreferrer">
+                            <img src="IMG/Albun4.png" alt="Álbum 4" class="banner-articulo">
+                        </a>
+
+                    </article>
+
+                </section>
+
+                <aside>
+
+                    <img src="IMG/Aside.png" alt="pUblicidad" class="Publicidad">
+
+                </aside>
+                
+
+            </section>
+
+        </main>
+
+        <footer>
+
+            <img src="IMG/Footer.png" alt="Footer">
+
+        </footer>
+
+    </div>
+
+    <script>
+
+const boton = document.getElementById("menu-toggle");
+const menu = document.getElementById("nav-menu");
+
+boton.addEventListener("click", () => {
+
+    menu.classList.toggle("active");
+
+});
+
+</script>
+</body>
+
+</html>

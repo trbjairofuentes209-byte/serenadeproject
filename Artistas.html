@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Maqueta HTML5</title>
+
+    <link rel="stylesheet" href="css/style.css">
+   
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <section class="banner-superior">
+         <div>
+            <img class="Logo" src="IMG/LogoSerenade-SinFondo.png" alt="Serenade">
+         </div>
+         <div>
+            <img class="Letras" src="IMG/LogoLetras.png" alt="Letra">
+         </div>
+
+         <div>
+          
+           <a href="https://music.youtube.com/" target="_blank" rel="noopener noreferrer">
+             <img class="YTM" src="IMG/Youtube-Music-Logo.png" alt="YTM">
+           </a>
+         </div>
+            </section>
+
+           <nav class="navbar">
+
+    <button class="menu-toggle" id="menu-toggle">
+        ☰
+    </button>
+
+    <ul class="nav-menu" id="nav-menu">
+        <li><a href="Index.html">Inicio</a></li>
+        <li><a href="#">Artistas</a></li>
+        <li><a href="Albunes.html">Álbumes</a></li>
+        <li><a href="Playlist.html">Listas de reproducción</a></li>
+    </ul>
+
+</nav>
+
+        </header>
+
+        <main>
+
+            <section class="hero">
+                <div>
+            <img class="BannerP" src="IMG/BannerPrincipal2.png" alt="Principal">
+             <img class="img-slide" src="IMG/Banner2.gif" alt="Principal">
+         </div>
+            </section>
+
+            <section class="contenido">
+
+                <section class="articulos">
+
+                    <article>
+                        <a href="https://music.youtube.com/@viviz.official" target="_blank" rel="noopener noreferrer">
+                            <img src="IMG/Artista1.png" alt="Artista 1" class="banner-articulo">
+                        </a>
+                    </article>
+
+                    <article>
+                        <a href="https://music.youtube.com/@katseyeworld" target="_blank" rel="noopener noreferrer">
+                            <img src="IMG/Artista2.png" alt="Artista 2" class="banner-articulo">
+                        </a>
+                    </article>
+
+                    <article>
+                        <a href="https://music.youtube.com/@prince_royce" target="_blank" rel="noopener noreferrer">
+                            <img src="IMG/Artista3.png" alt="Artista 3" class="banner-articulo">
+                        </a>
+                    </article>
+
+                    <article><a href="https://music.youtube.com/@Maluma_Official" target="_blank" rel="noopener noreferrer">
+                            <img src="IMG/Artista4.png" alt="Artista 4" class="banner-articulo">
+                        </a></article>
+
+                </section>
+
+                <aside>
+
+                    <img src="IMG/Aside.png" alt="pUblicidad" class="Publicidad">
+
+                </aside>
+                
+
+            </section>
+
+        </main>
+
+        <footer>
+
+            <img src="IMG/Footer.png" alt="Footer">
+
+        </footer>
+
+    </div>
+
+    <script>
+
+const boton = document.getElementById("menu-toggle");
+const menu = document.getElementById("nav-menu");
+
+boton.addEventListener("click", () => {
+
+    menu.classList.toggle("active");
+
+});
+
+</script>
+</body>
+
+</html>
